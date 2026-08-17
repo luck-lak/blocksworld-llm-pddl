@@ -1,5 +1,7 @@
 # Blocksworld LLM Planning
 
+[课程项目网址](https://www.lamda.nju.edu.cn/guolz/IntroAI/sp2026/project5.html)
+
 用大语言模型做积木世界（Blocksworld）规划 —— 南京大学《人工智能导论》（IntroAI, Spring 2026）Project 5。
 
 > **Q1 25/25 · Q2 25/25 · 机器评分 55/55** · 评测模型 `deepseek-chat`（temperature=0）
