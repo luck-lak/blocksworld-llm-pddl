@@ -1,0 +1,18 @@
+(define (problem task_03)
+  (:domain blocksworld)
+  (:objects A B C D - block)
+  (:init
+    (on D C)
+    (on C B)
+    (on B A)
+    (ontable A)
+    (clear D)
+    (handempty)
+  )
+  (:goal (and
+    (on A B)
+    (on B C)
+    (on C D)
+    (ontable D)
+  ))
+)

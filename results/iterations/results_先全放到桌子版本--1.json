@@ -1,0 +1,421 @@
+{
+  "summary": {
+    "total_tasks": 25,
+    "q1_goal_success": 23,
+    "q2_goal_success": 16,
+    "q1_rate": "92.0%",
+    "q2_rate": "64.0%",
+    "q1_score": 23.0,
+    "q2_score": 19.2,
+    "machine_total": 42.2
+  },
+  "details": [
+    {
+      "task_id": "task_01",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 3.92
+    },
+    {
+      "task_id": "task_01",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 1.37
+    },
+    {
+      "task_id": "task_02",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 5.25
+    },
+    {
+      "task_id": "task_02",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 1.33
+    },
+    {
+      "task_id": "task_03",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 12,
+      "time_s": 9.71
+    },
+    {
+      "task_id": "task_03",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 8,
+      "time_s": 1.67
+    },
+    {
+      "task_id": "task_04",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 4.78
+    },
+    {
+      "task_id": "task_04",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 1.96
+    },
+    {
+      "task_id": "task_05",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 8,
+      "time_s": 8.89
+    },
+    {
+      "task_id": "task_05",
+      "method": "q2",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 0,
+      "error": "pyperplan: 未找到可行计划（问题可能无解或状态描述错误）",
+      "time_s": 1.99
+    },
+    {
+      "task_id": "task_06",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 10,
+      "time_s": 9.79
+    },
+    {
+      "task_id": "task_06",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 10,
+      "time_s": 1.96
+    },
+    {
+      "task_id": "task_07",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 4.39
+    },
+    {
+      "task_id": "task_07",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 1.98
+    },
+    {
+      "task_id": "task_08",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 9.29
+    },
+    {
+      "task_id": "task_08",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 14,
+      "time_s": 1.78
+    },
+    {
+      "task_id": "task_09",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 12,
+      "time_s": 9.48
+    },
+    {
+      "task_id": "task_09",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 8,
+      "time_s": 1.77
+    },
+    {
+      "task_id": "task_10",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 20,
+      "time_s": 12.87
+    },
+    {
+      "task_id": "task_10",
+      "method": "q2",
+      "goal_success": false,
+      "plan_valid": true,
+      "num_steps": 12,
+      "time_s": 2.63
+    },
+    {
+      "task_id": "task_11",
+      "method": "q1",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 12,
+      "time_s": 10.47
+    },
+    {
+      "task_id": "task_11",
+      "method": "q2",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 0,
+      "error": "pyperplan: 未找到可行计划（问题可能无解或状态描述错误）",
+      "time_s": 2.41
+    },
+    {
+      "task_id": "task_12",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 10.7
+    },
+    {
+      "task_id": "task_12",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 1.74
+    },
+    {
+      "task_id": "task_13",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 8,
+      "time_s": 11.86
+    },
+    {
+      "task_id": "task_13",
+      "method": "q2",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 0,
+      "error": "pyperplan: 未找到可行计划（问题可能无解或状态描述错误）",
+      "time_s": 5.91
+    },
+    {
+      "task_id": "task_14",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 13.77
+    },
+    {
+      "task_id": "task_14",
+      "method": "q2",
+      "goal_success": false,
+      "plan_valid": true,
+      "num_steps": 14,
+      "time_s": 4.49
+    },
+    {
+      "task_id": "task_15",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 28,
+      "time_s": 14.35
+    },
+    {
+      "task_id": "task_15",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 2.51
+    },
+    {
+      "task_id": "task_16",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 12.22
+    },
+    {
+      "task_id": "task_16",
+      "method": "q2",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 0,
+      "error": "'Error: object table referenced in problem definition - but not defined'",
+      "time_s": 2.17
+    },
+    {
+      "task_id": "task_17",
+      "method": "q1",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 16,
+      "time_s": 9.83
+    },
+    {
+      "task_id": "task_17",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 2.78
+    },
+    {
+      "task_id": "task_18",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 4.94
+    },
+    {
+      "task_id": "task_18",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 2.02
+    },
+    {
+      "task_id": "task_19",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 24,
+      "time_s": 15.75
+    },
+    {
+      "task_id": "task_19",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 3.87
+    },
+    {
+      "task_id": "task_20",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 26,
+      "time_s": 19.68
+    },
+    {
+      "task_id": "task_20",
+      "method": "q2",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 0,
+      "error": "pyperplan: 未找到可行计划（问题可能无解或状态描述错误）",
+      "time_s": 396.36
+    },
+    {
+      "task_id": "nl_task_01",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 4,
+      "time_s": 6.37
+    },
+    {
+      "task_id": "nl_task_01",
+      "method": "q2",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 0,
+      "error": "'Error: unknown predicate not in goal definition'",
+      "time_s": 1.55
+    },
+    {
+      "task_id": "nl_task_02",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 6.02
+    },
+    {
+      "task_id": "nl_task_02",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 1.75
+    },
+    {
+      "task_id": "nl_task_03",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 14,
+      "time_s": 9.62
+    },
+    {
+      "task_id": "nl_task_03",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 10,
+      "time_s": 1.63
+    },
+    {
+      "task_id": "nl_task_04",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 18,
+      "time_s": 12.5
+    },
+    {
+      "task_id": "nl_task_04",
+      "method": "q2",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 0,
+      "error": "pyperplan: 未找到可行计划（问题可能无解或状态描述错误）",
+      "time_s": 2.14
+    },
+    {
+      "task_id": "nl_task_05",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 18,
+      "time_s": 12.8
+    },
+    {
+      "task_id": "nl_task_05",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 14,
+      "time_s": 2.62
+    }
+  ]
+}

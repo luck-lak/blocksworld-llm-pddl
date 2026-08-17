@@ -1,0 +1,415 @@
+{
+  "summary": {
+    "total_tasks": 25,
+    "q1_goal_success": 24,
+    "q2_goal_success": 24,
+    "q1_rate": "96.0%",
+    "q2_rate": "96.0%",
+    "q1_score": 24.0,
+    "q2_score": 28.8,
+    "machine_total": 52.8
+  },
+  "details": [
+    {
+      "task_id": "task_01",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 3.89
+    },
+    {
+      "task_id": "task_01",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 1.54
+    },
+    {
+      "task_id": "task_02",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 4.6
+    },
+    {
+      "task_id": "task_02",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 2.05
+    },
+    {
+      "task_id": "task_03",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 12,
+      "time_s": 6.83
+    },
+    {
+      "task_id": "task_03",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 8,
+      "time_s": 1.99
+    },
+    {
+      "task_id": "task_04",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 5.67
+    },
+    {
+      "task_id": "task_04",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 2.03
+    },
+    {
+      "task_id": "task_05",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 8,
+      "time_s": 7.64
+    },
+    {
+      "task_id": "task_05",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 8,
+      "time_s": 2.74
+    },
+    {
+      "task_id": "task_06",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 10,
+      "time_s": 10.24
+    },
+    {
+      "task_id": "task_06",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 10,
+      "time_s": 3.11
+    },
+    {
+      "task_id": "task_07",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 5.31
+    },
+    {
+      "task_id": "task_07",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 2.39
+    },
+    {
+      "task_id": "task_08",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 11.13
+    },
+    {
+      "task_id": "task_08",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 14,
+      "time_s": 2.46
+    },
+    {
+      "task_id": "task_09",
+      "method": "q1",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 6,
+      "time_s": 12.71
+    },
+    {
+      "task_id": "task_09",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 8,
+      "time_s": 2.12
+    },
+    {
+      "task_id": "task_10",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 18,
+      "time_s": 16.94
+    },
+    {
+      "task_id": "task_10",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 14,
+      "time_s": 5.64
+    },
+    {
+      "task_id": "task_11",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 14,
+      "time_s": 11.94
+    },
+    {
+      "task_id": "task_11",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 10,
+      "time_s": 2.11
+    },
+    {
+      "task_id": "task_12",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 17.45
+    },
+    {
+      "task_id": "task_12",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 2.44
+    },
+    {
+      "task_id": "task_13",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 8,
+      "time_s": 9.84
+    },
+    {
+      "task_id": "task_13",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 8,
+      "time_s": 3.01
+    },
+    {
+      "task_id": "task_14",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 18,
+      "time_s": 18.3
+    },
+    {
+      "task_id": "task_14",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 12,
+      "time_s": 3.38
+    },
+    {
+      "task_id": "task_15",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 28,
+      "time_s": 19.97
+    },
+    {
+      "task_id": "task_15",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 3.49
+    },
+    {
+      "task_id": "task_16",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 12,
+      "time_s": 16.17
+    },
+    {
+      "task_id": "task_16",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 12,
+      "time_s": 7.54
+    },
+    {
+      "task_id": "task_17",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 22,
+      "time_s": 21.95
+    },
+    {
+      "task_id": "task_17",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 5.92
+    },
+    {
+      "task_id": "task_18",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 4.83
+    },
+    {
+      "task_id": "task_18",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 2,
+      "time_s": 368.52
+    },
+    {
+      "task_id": "task_19",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 11.4
+    },
+    {
+      "task_id": "task_19",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 16,
+      "time_s": 9.48
+    },
+    {
+      "task_id": "task_20",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 30,
+      "time_s": 16.4
+    },
+    {
+      "task_id": "task_20",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 22,
+      "time_s": 408.87
+    },
+    {
+      "task_id": "nl_task_01",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 4,
+      "time_s": 5.72
+    },
+    {
+      "task_id": "nl_task_01",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 4,
+      "time_s": 1.84
+    },
+    {
+      "task_id": "nl_task_02",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 7.78
+    },
+    {
+      "task_id": "nl_task_02",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 2.26
+    },
+    {
+      "task_id": "nl_task_03",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 14,
+      "time_s": 20.07
+    },
+    {
+      "task_id": "nl_task_03",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 10,
+      "time_s": 1.8
+    },
+    {
+      "task_id": "nl_task_04",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 6,
+      "time_s": 8.02
+    },
+    {
+      "task_id": "nl_task_04",
+      "method": "q2",
+      "goal_success": false,
+      "plan_valid": false,
+      "num_steps": 0,
+      "error": "Unexpected token: **第五步：核验自查清单**.",
+      "time_s": 6.35
+    },
+    {
+      "task_id": "nl_task_05",
+      "method": "q1",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 14,
+      "time_s": 13.55
+    },
+    {
+      "task_id": "nl_task_05",
+      "method": "q2",
+      "goal_success": true,
+      "plan_valid": true,
+      "num_steps": 14,
+      "time_s": 4.19
+    }
+  ]
+}
