@@ -36,6 +36,8 @@ Blocksworld 是经典规划问题：给定积木的初始摆放与目标摆放�
 
 逐题明细（每个 task 的 Q1/Q2 是否通过、步数、耗时）见 [`results/results.json`](results/results.json)。
 
+📄 **完整实验报告（11 页）**：Q1/Q2 的 Prompt 设计全过程、25 题结果表、Q1 vs Q2 对比分析 —— 见 [reports/Blockworld实验报告.pdf](reports/Blockworld实验报告.pdf)。
+
 ## 解题思路：Q1 与 Q2
 
 **Q1 —— LLM 直接输出动作序列。** LLM 既要读懂题目，又要保证整条计划每一步都合法。Prompt 里的关键设计：
@@ -102,7 +104,7 @@ Blocksworld 是经典规划问题：给定积木的初始摆放与目标摆放�
 ```bash
 pip install -r requirements.txt
 
-# 配置环境变量（评测统一使用 deepseek-chat，只需填 API Key）
+# 配置环境变量（评测统一使用 deepseek-chat，只需填 API Key，请勿把 Key 提交到仓库）
 export OPENAI_API_KEY="你的 deepseek-key"
 export LLM_PROVIDER="openai-compatible"
 export LLM_BASE_URL="https://api.deepseek.com"
